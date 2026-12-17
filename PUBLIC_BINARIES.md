@@ -27,7 +27,7 @@ Depend on the public Core repository tag matching `<VERSION>` (binaryTarget URL 
 - iOS dSYMs
 - Android R8 mapping / seeds
 
-Debug symbols for a specific Core version are available from Network International support on request.
+Core debug symbols are retained privately per version and may be provided by Network International Support following a request that identifies the exact Core version.
 
 ## Integrity
 
